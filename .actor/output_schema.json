@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Output of Company Verification, VAT (VIES) & LEI (GLEIF) Checker",
+  "description": "Verify companies before doing business. Validate EU VAT numbers against VIES, look up LEI records in GLEIF, or search companies by name. Batch up to 50 checks per call, with a status field on every row.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Results",
+      "description": "One row per processed input",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Company Verification, VAT (VIES) & LEI (GLEIF) Checker",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "vatNumbers": {
+      "title": "VAT numbers",
+      "type": "array",
+      "editor": "stringList",
+      "description": "EU VAT numbers with country prefix, e.g. DE136695976 or NL123456789B01. Spaces, dots and dashes are ignored. GR is accepted for Greece (EL), XI for Northern Ireland. Max 50 items in total across all lists.",
+      "prefill": [
+        "DE136695976"
+      ]
+    },
+    "leis": {
+      "title": "LEI codes",
+      "type": "array",
+      "editor": "stringList",
+      "description": "20-character Legal Entity Identifiers (ISO 17442), e.g. HWUPKR0MPOU8FGXBT394. The checksum is validated, then the record is read from GLEIF. Max 50 items in total across all lists.",
+      "prefill": [
+        "HWUPKR0MPOU8FGXBT394"
+      ]
+    },
+    "companyNames": {
+      "title": "Company names",
+      "type": "array",
+      "editor": "stringList",
+      "description": "Company names to search in the GLEIF registry (2-200 characters each, max 10 names). Returns up to 5 best matches per name. Requires online checks.",
+      "prefill": []
+    },
+    "checkOnline": {
+      "title": "Check online",
+      "type": "boolean",
+      "editor": "checkbox",
+      "default": true,
+      "description": "If true, query VIES and GLEIF live. If false, only the offline format and checksum checks run (no registry lookup, no company names)."
+    }
+  },
+  "required": []
+}

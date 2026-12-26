@@ -1,0 +1,169 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "type": {
+        "description": "type",
+        "example": "vat"
+      },
+      "query": {
+        "description": "query",
+        "example": "DE136695976"
+      },
+      "status": {
+        "description": "status",
+        "example": "ok"
+      },
+      "formatValid": {
+        "description": "formatValid",
+        "example": true
+      },
+      "valid": {
+        "description": "valid",
+        "example": null
+      },
+      "countryCode": {
+        "description": "countryCode",
+        "example": "DE"
+      },
+      "vatNumber": {
+        "description": "vatNumber",
+        "example": "136695976"
+      },
+      "lei": {
+        "description": "lei",
+        "example": null
+      },
+      "name": {
+        "description": "name",
+        "example": null
+      },
+      "address": {
+        "description": "address",
+        "example": null
+      },
+      "jurisdiction": {
+        "description": "jurisdiction",
+        "example": null
+      },
+      "entityStatus": {
+        "description": "entityStatus",
+        "example": null
+      },
+      "registrationStatus": {
+        "description": "registrationStatus",
+        "example": null
+      },
+      "nextRenewalDate": {
+        "description": "nextRenewalDate",
+        "example": null
+      },
+      "registrationNumber": {
+        "description": "registrationNumber",
+        "example": null
+      },
+      "requestDate": {
+        "description": "requestDate",
+        "example": null
+      },
+      "source": {
+        "description": "source",
+        "example": "offline-format-check"
+      },
+      "message": {
+        "description": "message",
+        "example": "Format only; set checkOnline=true to verify with VIES"
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "type",
+          "query",
+          "status",
+          "formatValid",
+          "valid",
+          "countryCode",
+          "vatNumber",
+          "lei",
+          "name",
+          "address",
+          "jurisdiction",
+          "entityStatus",
+          "registrationStatus",
+          "nextRenewalDate",
+          "registrationNumber",
+          "requestDate",
+          "source",
+          "message"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "type": {
+            "label": "type"
+          },
+          "query": {
+            "label": "query"
+          },
+          "status": {
+            "label": "status"
+          },
+          "formatValid": {
+            "label": "formatValid"
+          },
+          "valid": {
+            "label": "valid"
+          },
+          "countryCode": {
+            "label": "countryCode"
+          },
+          "vatNumber": {
+            "label": "vatNumber"
+          },
+          "lei": {
+            "label": "lei"
+          },
+          "name": {
+            "label": "name"
+          },
+          "address": {
+            "label": "address"
+          },
+          "jurisdiction": {
+            "label": "jurisdiction"
+          },
+          "entityStatus": {
+            "label": "entityStatus"
+          },
+          "registrationStatus": {
+            "label": "registrationStatus"
+          },
+          "nextRenewalDate": {
+            "label": "nextRenewalDate"
+          },
+          "registrationNumber": {
+            "label": "registrationNumber"
+          },
+          "requestDate": {
+            "label": "requestDate"
+          },
+          "source": {
+            "label": "source"
+          },
+          "message": {
+            "label": "message"
+          }
+        }
+      }
+    }
+  }
+}
